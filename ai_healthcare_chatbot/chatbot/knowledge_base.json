@@ -1,0 +1,7 @@
+{
+  "fever": ["Common Cold", "Flu", "Malaria", "Typhoid"],
+  "cough": ["Common Cold", "Flu", "Bronchitis", "Asthma"],
+  "headache": ["Migraine", "Dehydration", "Stress", "Tension Headache"],
+  "chest pain": ["Heart Disease", "Anxiety", "Muscle Strain"],
+  "fatigue": ["Anemia", "Thyroid Disorder", "Depression"]
+}
